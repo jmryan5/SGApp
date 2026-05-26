@@ -1,0 +1,9 @@
+applications:
+  - name: sgcxai
+    memory: 64M
+    disk_quota: 128M
+    instances: 1
+    buildpacks:
+      - staticfile_buildpack
+    routes:
+      - route: sgcxai.cfapps.eu10.hana.ondemand.com
